@@ -100,17 +100,7 @@ MySQL-Data-Analysis-Project/
 6. Execute the Exploratory Data Analysis queries.
 7. Explore the results and insights.
 
-## 👨‍💻 Author
 
-**Aditya Dinesh Sonawane**
-
-Data Analyst | Aspiring Machine Learning Engineer | Data Science Enthusiast | n8n Automation Developer
-
-📍 Nashik, Maharashtra, India
-
-- GitHub: [Aditya1710S](https://github.com/Aditya1710S)
-- LinkedIn: [Connect with me](https://linkedin.com/in/aditya-sonawane-6b802b2a2)
-- Portfolio: [My Portfolio](https://github.com/Aditya1710S/aditya-sonawane-portfolio)
 
 ---
 
